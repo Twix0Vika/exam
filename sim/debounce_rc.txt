@@ -1,1 +1,10 @@
-https://www.falstad.com/s.py?s=THedbc
+Емуляція:
+
+https://falstad.com/circuit/circuitjs.html?ctz=DwYwlgTgBAZgvAIgIwKgFwM6IAwDpsEECsqYIiATErkQJwDMtAHAOwX1LYBsSALEhVQgARoi71UAB1EIi2VADcIiElAC2mFQFMAtEhQA+AFBQowAEpQAHoiQsuUJF2yOBj56njIuqAO5fBWGVkeXUAQysFFQQAemNTYGgbZHt3F3psXjTPHFRgzkJY+LMQa0QMrKd0zKgKXlCvUPIEPEICFCgwKJb8bA6MYNCFABNEHTwWIiY7bAomegpaCntmIpMzAHMyhAraogdd5cDGtYSASQA7BS0INDALjYBlEAALNTA0NG3dqqheJhcVRyLVQGAANoMaKgwWhbLguD4oABXWE7XD0CRQMEAewu0Sx2JgJzi62Avm+NQo+ygh3qwPkJIS2KgWjxCF4oMkYg5sEQVjCUlyxQSkig3VCGGaJEZpjMou6mMlOF6BFo9n2VNOZhi2OKwGZrNyUAwXIQXB5Xn5guQCGFcrFRqVsi1IodO1BzTwKBlwB1xl94AgxiAA
+
+
+Вузол антидребезгу (RC-фільтр + інвертуючий тригер Шмітта)
+Номінали: R = 10 кОм, C = 1 мкФ
+Вхідний сигнал: 10 Гц (імітація брязкоту контактів)
+
+
